@@ -1,6 +1,6 @@
 # Task 3: Creating volume
 
-### 1. You need to use `docker volume create` to create a volume and share the volume between two containers.
+### 1. You need to use `podman volume create` to create a volume and share the volume between two containers.
 
 ### 2. You need to use `bind mounts` to share a directory between two containers.
 
